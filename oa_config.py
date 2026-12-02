@@ -73,7 +73,10 @@ LEAGUES = [
 ]
 
 # Vaste opstellingspagina per club (oa_club.py) i.p.v. een artikel per wedstrijd (24-10-2026)
-CLUBPAGINA_LEAGUES = {"eredivisie", "eerste-divisie"}
+# 2-12-2026: de vaste clubpagina's zijn offline (301 naar /opstellingen). Ze haalden over vier weken
+# 0 klikken uit 181 impressies, en met de avondronde uit zouden ze alleen maar verouderen onder een
+# kop die "vandaag" belooft. Leeg houden, anders zet een handmatige run ze weer live.
+CLUBPAGINA_LEAGUES = set()   # was: {"eredivisie", "eerste-divisie"}
 # 9-11-2026: vaste pagina voor één ploeg binnen een competitie (API-teamnaam). Oranje: /nieuws/opstelling-oranje-vandaag
 # (ZOEKNAAM Nederland -> Oranje). Alleen die ploeg krijgt de vaste pagina; er komt dan geen los wedstrijdartikel.
 CLUBPAGINA_TEAMS = {"nations-league": ["Netherlands"], "friendlies": ["Netherlands"]}
