@@ -1,10 +1,13 @@
 name: Opstellingen genereren (avond ervoor)
 
 on:
-  schedule:
-    # 18:00 UTC = 20:00 CEST (zomertijd) / 19:00 CET (wintertijd).
-    # Draait elke avond en maakt de artikelen voor de VOLGENDE dag.
-    - cron: "0 18 * * *"
+  # UIT sinds 2-12-2026 (opdracht Jasper). De opstellingen-artikelen haalden over vier weken nog 22 klikken
+  # uit 90 pagina's (0,24 per pagina, min 95 procent sinds de core update), dus de avondronde is gestopt.
+  # De artikelen die er al staan blijven bestaan en worden door finalize.yml nog bijgewerkt; het
+  # opstellingenblok in de voorbeschouwingen loopt via vb_sync.py op de Mac en verandert hier niet door.
+  # Weer aanzetten: haal het commentaar voor de twee schedule-regels hieronder weg.
+  # schedule:
+  #   - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       date:
