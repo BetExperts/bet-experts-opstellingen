@@ -17,6 +17,7 @@ from datetime import datetime, timedelta
 BASE = "https://www.footymetrics.com"
 UA = "BetExpertsBot/1.0 (+https://www.bet-experts.nl; opstellingen, met toestemming)"
 PAUSE = 1.0
+PAUZE = True      # 22-12-2026 (Jasper): niets ophalen bij FootyMetrics tot hij het zelf zegt; agent gebruikt dan de eigen methode
 
 # API-Football-naam (geslugd) -> FootyMetrics-teamslug, waar ze afwijken
 ALIAS = {
@@ -34,6 +35,8 @@ def _slug(s):
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s)).strip("-")
 
 def _get(url):
+    if PAUZE:
+        raise RuntimeError("FootyMetrics staat op pauze")
     if url in _pages:
         return _pages[url]
     time.sleep(PAUSE)
@@ -131,6 +134,8 @@ def confirmed(home_api_name, away_api_name, ymd):
     return _lookup(home_api_name, away_api_name, ymd, want_confirmed=True)
 
 def _lookup(home_api_name, away_api_name, ymd, want_confirmed=False):
+    if PAUZE:
+        return None
     try:
         homes, aways = _candidates(home_api_name), _candidates(away_api_name)
         if not homes or not aways:
