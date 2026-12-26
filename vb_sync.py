@@ -201,6 +201,12 @@ def herschrijf_afw(content, afw, ids, namen, eigen):
     return A_RE.sub(sub, content or ""), nieuw_eigen
 
 
+# 26-12-2026, op verzoek van Jasper: de wedstrijdpagina (Worker nieuws-ssr) toont de definitieve opstelling en de afwezigen
+# zelf. De tekst van het artikel blijft dus zoals de schrijver hem maakte; hier gaat de elf alleen nog naar KV (fx:<id>),
+# want daar leest de pagina hem uit. Terugdraaien: True.
+TEKST_BIJWERKEN = False
+
+
 def sync_een(fid, item, ko, st, dry=False):
     fx = api.match(fid)
     if not fx:
@@ -214,7 +220,7 @@ def sync_een(fid, item, ko, st, dry=False):
                                                      [p["player"]["name"] for p in lus[str(t["id"])]["startXI"]]
                                                      for t in (th, ta)] if status else []),
                                   ensure_ascii=False).encode()).hexdigest()[:12]
-    kop_klopt = not status or all(kop(item["fieldData"].get(v) or "", status) == (item["fieldData"].get(v) or "")
+    kop_klopt = not TEKST_BIJWERKEN or not status or all(kop(item["fieldData"].get(v) or "", status) == (item["fieldData"].get(v) or "")
                                   for v in ("content", "content-2"))
     if sig == st.get("sig") and kop_klopt:
         return f"{status or 'afwezigen'}: ongewijzigd"
@@ -222,7 +228,7 @@ def sync_een(fid, item, ko, st, dry=False):
     namen, ids = [nl_name(th["name"]), nl_name(ta["name"])], [th["id"], ta["id"]]
     velden = {}
     c2 = fd.get("content-2") or ""
-    if status:
+    if status and TEKST_BIJWERKEN:
         c2n = herschrijf(c2, status, lus, th["id"], ta["id"], namen)
         if c2n is None:
             return "opstellingsregels niet gevonden in de tekst"
@@ -233,9 +239,9 @@ def sync_een(fid, item, ko, st, dry=False):
     # kop van het blok meeschakelen: 'Blessures & Vermoedelijke Opstellingen' <-> 'Blessures & Definitieve Opstellingen'
     if status:
         c1, c2 = kop(c1, status), kop(c2, status)
-    if c2 != (fd.get("content-2") or ""):
+    if TEKST_BIJWERKEN and c2 != (fd.get("content-2") or ""):
         velden["content-2"] = c2
-    if c1 != (fd.get("content") or ""):
+    if TEKST_BIJWERKEN and c1 != (fd.get("content") or ""):
         velden["content"] = c1
     kv = {"fixture": fid, "status": status, "bijgewerkt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
           "response": [lus[str(th["id"])], lus[str(ta["id"])]] if status else [],

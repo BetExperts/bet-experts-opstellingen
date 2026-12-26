@@ -104,6 +104,12 @@ def plaats(htmltxt, block):
     return block + htmltxt
 
 
+# 26-12-2026, op verzoek van Jasper: de wedstrijdpagina (Worker nieuws-ssr) toont uitslag, doelpunten en statistieken zelf,
+# live uit de API. Een uitslagregel in de tekst van de voorbeschouwing is dus dubbel. Opstellings- en live-kijken-artikelen
+# hebben die pagina niet en krijgen de regel nog wel. Terugdraaien: False.
+VOORBESCHOUWING_OVERSLAAN = True
+
+
 def run(dry=False, days=3, max_items=800):
     now = datetime.now(timezone.utc)
     lo, hi = now - timedelta(days=days), now - timedelta(hours=2, minutes=30)
@@ -111,6 +117,8 @@ def run(dry=False, days=3, max_items=800):
     for it in CL.fetch_items(max_items):
         fd = it["fieldData"]; k = CL.kind(fd); ko = CL.kickoff(fd)
         if not k or not ko or not (lo <= ko <= hi) or not it.get("lastPublished") or it.get("isDraft"):
+            continue
+        if k == "voorb" and VOORBESCHOUWING_OVERSLAAN:
             continue
         h, a = fd.get("home-team-id"), fd.get("away-team-id")
         if not h or not a:
