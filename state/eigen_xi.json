@@ -740,20 +740,28 @@
  },
  "1593731": {
   "947": {
-   "afwezig": [],
+   "afwezig": [
+    "Emmett Shaw"
+   ],
    "in": {}
   },
   "940": {
    "afwezig": [
     "Jaiden Kucharski",
-    "Sam Sutton"
+    "Sam Sutton",
+    "Brian Kaltak",
+    "Louis Sollitt",
+    "Matt Dench"
    ],
    "in": {}
   }
  },
  "1643051": {
   "2870": {
-   "afwezig": [],
+   "afwezig": [
+    "Yuri César",
+    "Guilherme Bala"
+   ],
    "in": {}
   },
   "2876": {
@@ -862,13 +870,17 @@
  },
  "1557543": {
   "57": {
-   "afwezig": [],
+   "afwezig": [
+    "Exequiel Palacios",
+    "Darnell Furlong"
+   ],
    "in": {}
   },
   "49": {
    "afwezig": [
     "Reece James",
-    "Jorrel Hato"
+    "Jorrel Hato",
+    "Marco Palestra"
    ],
    "in": {}
   }
@@ -883,7 +895,9 @@
   },
   "55": {
    "afwezig": [
-    "Jannik Schuster"
+    "Jannik Schuster",
+    "Mathias Jensen",
+    "Rico Henry"
    ],
    "in": {}
   }
@@ -903,7 +917,8 @@
     "Davy Gui",
     "Sabit Abdulai",
     "Zé Rafael",
-    "Nabil Touaizi"
+    "Nabil Touaizi",
+    "Bastien Meupiyou"
    ],
    "in": {
     "Ferro": "Xavi Sintes",
@@ -913,7 +928,9 @@
  },
  "1556752": {
   "257": {
-   "afwezig": [],
+   "afwezig": [
+    "Dan Neil"
+   ],
    "in": {}
   },
   "253": {
@@ -923,7 +940,9 @@
  },
  "1556749": {
   "1386": {
-   "afwezig": [],
+   "afwezig": [
+    "Lyall Cameron"
+   ],
    "in": {}
   },
   "247": {
@@ -949,7 +968,10 @@
  },
  "1556748": {
   "252": {
-   "afwezig": [],
+   "afwezig": [
+    "Lewis Mayo",
+    "Emmanuel Gyamfi"
+   ],
    "in": {}
   },
   "256": {
@@ -987,7 +1009,12 @@
  },
  "1657491": {
   "968": {
-   "afwezig": [],
+   "afwezig": [
+    "Salaheddine Kouffi",
+    "Yahya Attiat Allah",
+    "S. Cofi",
+    "Y. Attiyat Allah"
+   ],
    "in": {}
   },
   "969": {
@@ -1001,7 +1028,11 @@
    "in": {}
   },
   "976": {
-   "afwezig": [],
+   "afwezig": [
+    "Othmane Chraibi",
+    "Adam Ennaffati",
+    "Chemseddine Knaidil"
+   ],
    "in": {}
   }
  },
@@ -1032,7 +1063,8 @@
  "1555590": {
   "604": {
    "afwezig": [
-    "Ester Sokler"
+    "Ester Sokler",
+    "Hisham Layous"
    ],
    "in": {
     "Ester Sokler": "Elad Madmon"
@@ -1043,6 +1075,145 @@
    "in": {
     "Ester Sokler": "Elad Madmon"
    }
+  }
+ },
+ "1593732": {
+  "941": {
+   "afwezig": [],
+   "in": {}
+  },
+  "945": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1593733": {
+  "24608": {
+   "afwezig": [
+    "Nando Pijnaker",
+    "Callan Elliot"
+   ],
+   "in": {}
+  },
+  "948": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1651280": {
+  "4744": {
+   "afwezig": [],
+   "in": {}
+  },
+  "15130": {
+   "afwezig": [
+    "Max Scholze"
+   ],
+   "in": {}
+  }
+ },
+ "1603118": {
+  "2934": {
+   "afwezig": [
+    "Madallah Al-Olayan"
+   ],
+   "in": {}
+  },
+  "2944": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1603121": {
+  "10509": {
+   "afwezig": [],
+   "in": {}
+  },
+  "2945": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1603120": {
+  "2938": {
+   "afwezig": [
+    "Saad Al-Mousa",
+    "Hassan Kadesh"
+   ],
+   "in": {}
+  },
+  "2936": {
+   "afwezig": [
+    "Fares Al-Ghamdi",
+    "Bassam Al-Hurayji"
+   ],
+   "in": {}
+  }
+ },
+ "1603116": {
+  "2951": {
+   "afwezig": [],
+   "in": {}
+  },
+  "2931": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1603124": {
+  "10513": {
+   "afwezig": [],
+   "in": {}
+  },
+  "2929": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1603122": {
+  "2939": {
+   "afwezig": [
+    "Sultan Al-Ghannam"
+   ],
+   "in": {},
+   "wissels": {
+    "Raghed Najjar": "Bento",
+    "Majed Qasheesh": "M. Simakan",
+    "Sami Al Naji": "R. Al Ghamdi",
+    "Abdullah Al Khaibari": "Samu Costa",
+    "Saad Haqawi": "Joao Felix",
+    "Abdulrahman Ghareeb": "S. Mane",
+    "Abdullah Al Hamdan": "C. Ronaldo"
+   }
+  },
+  "2932": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1593734": {
+  "939": {
+   "afwezig": [],
+   "in": {}
+  },
+  "15550": {
+   "afwezig": [
+    "James Hilton"
+   ],
+   "in": {}
+  }
+ },
+ "1593735": {
+  "942": {
+   "afwezig": [
+    "Kazuki Nagasawa",
+    "Fin Roa Conchie"
+   ],
+   "in": {}
+  },
+  "946": {
+   "afwezig": [],
+   "in": {}
   }
  }
 }
