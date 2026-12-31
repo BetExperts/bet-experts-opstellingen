@@ -795,7 +795,11 @@
     "Manuel Ugarte",
     "Benjamin Šeško",
     "Leny Yoro",
-    "Carlos Baleba"
+    "Carlos Baleba",
+    "Matthijs de Ligt",
+    "Matheus Cunha",
+    "Mason Mount",
+    "Joshua Zirkzee"
    ],
    "in": {}
   },
@@ -810,7 +814,10 @@
  },
  "1557545": {
   "34": {
-   "afwezig": [],
+   "afwezig": [
+    "Tino Livramento",
+    "Ewen Jaouen"
+   ],
    "in": {}
   },
   "65": {
@@ -844,7 +851,9 @@
   },
   "35": {
    "afwezig": [
-    "Adrien Truffert"
+    "Adrien Truffert",
+    "Alex Tóth",
+    "Juanlu Sánchez"
    ],
    "in": {}
   }
@@ -1079,11 +1088,20 @@
  },
  "1593732": {
   "941": {
-   "afwezig": [],
+   "afwezig": [
+    "Trent Sainsbury",
+    "Daniel Scarlett",
+    "John-Kymani Gordon"
+   ],
    "in": {}
   },
   "945": {
-   "afwezig": [],
+   "afwezig": [
+    "Medin Memeti",
+    "Andrew Nabbout",
+    "Quinn MacNicol",
+    "Ryan Kalms"
+   ],
    "in": {}
   }
  },
@@ -1115,7 +1133,8 @@
  "1603118": {
   "2934": {
    "afwezig": [
-    "Madallah Al-Olayan"
+    "Madallah Al-Olayan",
+    "Ondrej Duda"
    ],
    "in": {}
   },
@@ -1138,7 +1157,10 @@
   "2938": {
    "afwezig": [
     "Saad Al-Mousa",
-    "Hassan Kadesh"
+    "Hassan Kadesh",
+    "Mukhtar Ali",
+    "Mamadou Doumbia",
+    "Georginio Wijnaldum"
    ],
    "in": {}
   },
@@ -1152,7 +1174,9 @@
  },
  "1603116": {
   "2951": {
-   "afwezig": [],
+   "afwezig": [
+    "Juriën Gaari"
+   ],
    "in": {}
   },
   "2931": {
@@ -1166,14 +1190,21 @@
    "in": {}
   },
   "2929": {
-   "afwezig": [],
+   "afwezig": [
+    "Ivan Toney",
+    "Ali Majrashi"
+   ],
    "in": {}
   }
  },
  "1603122": {
   "2939": {
    "afwezig": [
-    "Sultan Al-Ghannam"
+    "Sultan Al-Ghannam",
+    "Ângelo Gabriel",
+    "Nawaf Boushal",
+    "Iñigo Martínez",
+    "Abdulelah Al-Amri"
    ],
    "in": {},
    "wissels": {
@@ -1213,6 +1244,653 @@
   },
   "946": {
    "afwezig": [],
+   "in": {}
+  }
+ },
+ "1557552": {
+  "63": {
+   "afwezig": [
+    "Brenden Aaronson"
+   ],
+   "in": {}
+  },
+  "45": {
+   "afwezig": [
+    "Christian Nørgaard"
+   ],
+   "in": {}
+  }
+ },
+ "1563376": {
+  "58": {
+   "afwezig": [
+    "Caleb Taylor"
+   ],
+   "in": {}
+  },
+  "39": {
+   "afwezig": [
+    "Adam Armstrong",
+    "Nasser Djiga"
+   ],
+   "in": {}
+  }
+ },
+ "1563381": {
+  "60": {
+   "afwezig": [],
+   "in": {}
+  },
+  "75": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1563375": {
+  "70": {
+   "afwezig": [],
+   "in": {}
+  },
+  "59": {
+   "afwezig": [
+    "Delano Burgzorg"
+   ],
+   "in": {}
+  }
+ },
+ "1563378": {
+  "41": {
+   "afwezig": [
+    "Flynn Downes",
+    "James Bree",
+    "Welington"
+   ],
+   "in": {}
+  },
+  "43": {
+   "afwezig": [
+    "Yousef Salech",
+    "Dylan Lawlor"
+   ],
+   "in": {}
+  }
+ },
+ "1563372": {
+  "56": {
+   "afwezig": [],
+   "in": {}
+  },
+  "48": {
+   "afwezig": [
+    "Jarrod Bowen"
+   ],
+   "in": {}
+  }
+ },
+ "1563382": {
+  "1837": {
+   "afwezig": [
+    "Nathan Broadhead",
+    "Josh Windass",
+    "Callum O'Hare",
+    "Sam Smith",
+    "Ben Sheaf",
+    "Seb Revan"
+   ],
+   "in": {}
+  },
+  "68": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1563373": {
+  "44": {
+   "afwezig": [
+    "Josh Cullen",
+    "Reo Hatate"
+   ],
+   "in": {}
+  },
+  "62": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1563371": {
+  "54": {
+   "afwezig": [
+    "Ethan Laird"
+   ],
+   "in": {}
+  },
+  "1355": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1563380": {
+  "38": {
+   "afwezig": [],
+   "in": {}
+  },
+  "72": {
+   "afwezig": [
+    "Jimmy Dunne",
+    "Jake Clarke-Salter",
+    "Dennis Cirkin",
+    "Kwame Poku",
+    "Amadou Mbengue"
+   ],
+   "in": {}
+  }
+ },
+ "1563377": {
+  "71": {
+   "afwezig": [
+    "Kenny McLean",
+    "Ali Ahmed",
+    "Oscar Schwartau",
+    "Anis Ben Slimane"
+   ],
+   "in": {}
+  },
+  "1379": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1563379": {
+  "76": {
+   "afwezig": [
+    "Ronald",
+    "Cameron Burgess"
+   ],
+   "in": {}
+  },
+  "1335": {
+   "afwezig": [
+    "Collins Sichenje",
+    "Rob Apter"
+   ],
+   "in": {}
+  }
+ },
+ "1563374": {
+  "69": {
+   "afwezig": [
+    "David Ozoh"
+   ],
+   "in": {}
+  },
+  "67": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1564504": {
+  "1373": {
+   "afwezig": [
+    "Oliver Dovin",
+    "Nick Oyekunle"
+   ],
+   "in": {}
+  },
+  "1338": {
+   "afwezig": [
+    "Mark Harris"
+   ],
+   "in": {}
+  }
+ },
+ "1564506": {
+  "53": {
+   "afwezig": [
+    "Jack Marriott"
+   ],
+   "in": {}
+  },
+  "1348": {
+   "afwezig": [
+    "Ben Wiles",
+    "Alex Gilbey"
+   ],
+   "in": {}
+  }
+ },
+ "1564509": {
+  "61": {
+   "afwezig": [],
+   "in": {}
+  },
+  "1343": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1564499": {
+  "1333": {
+   "afwezig": [],
+   "in": {}
+  },
+  "1350": {
+   "afwezig": [
+    "Sam Hughes"
+   ],
+   "in": {}
+  }
+ },
+ "1564507": {
+  "74": {
+   "afwezig": [],
+   "in": {}
+  },
+  "37": {
+   "afwezig": [
+    "Marcus McGuane",
+    "Radinio Balker",
+    "Ilias Bronkhorst",
+    "Archie Collins",
+    "Samson Tovide"
+   ],
+   "in": {}
+  }
+ },
+ "1564501": {
+  "1356": {
+   "afwezig": [
+    "Albie Morgan"
+   ],
+   "in": {}
+  },
+  "1354": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1564500": {
+  "747": {
+   "afwezig": [
+    "Rylan Brownlie"
+   ],
+   "in": {}
+  },
+  "1376": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1564510": {
+  "1358": {
+   "afwezig": [],
+   "in": {}
+  },
+  "46": {
+   "afwezig": [
+    "Alex McCarthy"
+   ],
+   "in": {}
+  }
+ },
+ "1564502": {
+  "1832": {
+   "afwezig": [],
+   "in": {}
+  },
+  "1368": {
+   "afwezig": [
+    "Terry Taylor"
+   ],
+   "in": {}
+  }
+ },
+ "1550249": {
+  "490": {
+   "afwezig": [
+    "Yerry Mina",
+    "Kevin Carlos",
+    "Raphael Kofler",
+    "Mattia Felici",
+    "Joseph Liteta"
+   ],
+   "in": {}
+  },
+  "495": {
+   "afwezig": [
+    "Junior Messias",
+    "Lorenzo Colombo"
+   ],
+   "in": {}
+  }
+ },
+ "1550251": {
+  "502": {
+   "afwezig": [
+    "Christ Inao Oulaï"
+   ],
+   "in": {}
+  },
+  "487": {
+   "afwezig": [
+    "Danilho Doekhi",
+    "Josip Šutalo"
+   ],
+   "in": {}
+  }
+ },
+ "1550255": {
+  "503": {
+   "afwezig": [
+    "Rolando Mandragora",
+    "Ardian Ismajli",
+    "Rafik Belghali"
+   ],
+   "in": {
+    "Ardian Ismajli": "Pietro Comuzzo"
+   }
+  },
+  "517": {
+   "afwezig": [
+    "Juan Jesus"
+   ],
+   "in": {
+    "Ardian Ismajli": "Pietro Comuzzo"
+   }
+  }
+ },
+ "1550247": {
+  "497": {
+   "afwezig": [
+    "Nahuel Molina"
+   ],
+   "in": {}
+  },
+  "512": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1550253": {
+  "1579": {
+   "afwezig": [
+    "Samuele Birindelli"
+   ],
+   "in": {
+    "Samuele Birindelli": "Idrissa Touré"
+   }
+  },
+  "489": {
+   "afwezig": [
+    "Mario Gila",
+    "Matteo Gabbia",
+    "Samuel Chukwueze",
+    "Alexis Saelemaekers"
+   ],
+   "in": {
+    "Samuele Birindelli": "Idrissa Touré"
+   }
+  }
+ },
+ "1552855": {
+  "106": {
+   "afwezig": [
+    "Pathé Mboup",
+    "Mamady Diambou"
+   ],
+   "in": {}
+  },
+  "81": {
+   "afwezig": [
+    "Derek Cornelius"
+   ],
+   "in": {}
+  }
+ },
+ "1552859": {
+  "91": {
+   "afwezig": [
+    "Paris Brunner"
+   ],
+   "in": {}
+  },
+  "84": {
+   "afwezig": [
+    "Antoine Mendy",
+    "Laurent Abergel"
+   ],
+   "in": {}
+  }
+ },
+ "1552861": {
+  "96": {
+   "afwezig": [
+    "Mark McKenzie"
+   ],
+   "in": {}
+  },
+  "77": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1552858": {
+  "97": {
+   "afwezig": [
+    "Formose Mendy"
+   ],
+   "in": {}
+  },
+  "108": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1552862": {
+  "110": {
+   "afwezig": [],
+   "in": {}
+  },
+  "94": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1570509": {
+  "728": {
+   "afwezig": [
+    "Luiz Felipe"
+   ],
+   "in": {}
+  },
+  "530": {
+   "afwezig": [
+    "Ademola Lookman"
+   ],
+   "in": {}
+  }
+ },
+ "1570506": {
+  "539": {
+   "afwezig": [
+    "Nacho Pérez",
+    "Manu Sánchez"
+   ],
+   "in": {}
+  },
+  "532": {
+   "afwezig": [
+    "Jesús Vázquez",
+    "Diego López"
+   ],
+   "in": {}
+  }
+ },
+ "1570511": {
+  "548": {
+   "afwezig": [
+    "Ander Barrenetxea"
+   ],
+   "in": {
+    "Jon Moncayola": "Lucas Torró",
+    "Enzo Boyomo": "Jorge Herrando"
+   }
+  },
+  "727": {
+   "afwezig": [
+    "Enzo Boyomo",
+    "Jon Moncayola"
+   ],
+   "in": {
+    "Jon Moncayola": "Lucas Torró",
+    "Enzo Boyomo": "Jorge Herrando"
+   }
+  }
+ },
+ "1570505": {
+  "540": {
+   "afwezig": [
+    "Edu Expósito",
+    "Gabriel Moscardo",
+    "Álex Calatrava"
+   ],
+   "in": {}
+  },
+  "529": {
+   "afwezig": [
+    "Gerard Martín",
+    "Frenkie de Jong",
+    "Andreas Christensen",
+    "Roony Bardghji"
+   ],
+   "in": {}
+  }
+ },
+ "1575598": {
+  "228": {
+   "afwezig": [
+    "Luis Suárez"
+   ],
+   "in": {
+    "Luis Suárez": "Fotis Ioannidis"
+   }
+  },
+  "227": {
+   "afwezig": [],
+   "in": {
+    "Luis Suárez": "Fotis Ioannidis"
+   }
+  }
+ },
+ "1603119": {
+  "2930": {
+   "afwezig": [],
+   "in": {}
+  },
+  "10511": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1603117": {
+  "26738": {
+   "afwezig": [],
+   "in": {}
+  },
+  "2940": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1603123": {
+  "2933": {
+   "afwezig": [
+    "Julián Quiñones",
+    "Christopher Bonsu Baah",
+    "Mohammed Al-Qahtani"
+   ],
+   "in": {}
+  },
+  "2928": {
+   "afwezig": [
+    "Majed Kanabah"
+   ],
+   "in": {}
+  }
+ },
+ "1643094": {
+  "22321": {
+   "afwezig": [],
+   "in": {}
+  },
+  "2865": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1643095": {
+  "2872": {
+   "afwezig": [],
+   "in": {}
+  },
+  "10155": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1643093": {
+  "2873": {
+   "afwezig": [],
+   "in": {}
+  },
+  "2879": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1593736": {
+  "943": {
+   "afwezig": [],
+   "in": {}
+  },
+  "947": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1564508": {
+  "4686": {
+   "afwezig": [
+    "Kyron Gordon",
+    "Ryan Glover"
+   ],
+   "in": {}
+  },
+  "748": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1564503": {
+  "1370": {
+   "afwezig": [],
+   "in": {}
+  },
+  "1374": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1564505": {
+  "1357": {
+   "afwezig": [
+    "Alex Mitchell"
+   ],
+   "in": {}
+  },
+  "1359": {
+   "afwezig": [
+    "Gideon Kodua"
+   ],
    "in": {}
   }
  }
