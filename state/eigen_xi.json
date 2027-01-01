@@ -1109,12 +1109,21 @@
   "24608": {
    "afwezig": [
     "Nando Pijnaker",
-    "Callan Elliot"
+    "Callan Elliot",
+    "Aaron Calver",
+    "Luka Vicelich",
+    "Jake Brimmer",
+    "Oli Sail"
    ],
    "in": {}
   },
   "948": {
-   "afwezig": [],
+   "afwezig": [
+    "Jake Najdovski",
+    "Brody Burkitt",
+    "Fabian Talladira",
+    "Ryan White"
+   ],
    "in": {}
   }
  },
@@ -1125,7 +1134,8 @@
   },
   "15130": {
    "afwezig": [
-    "Max Scholze"
+    "Max Scholze",
+    "Robinho"
    ],
    "in": {}
   }
@@ -1224,12 +1234,18 @@
  },
  "1593734": {
   "939": {
-   "afwezig": [],
+   "afwezig": [
+    "Anthony Pantazopoulos"
+   ],
    "in": {}
   },
   "15550": {
    "afwezig": [
-    "James Hilton"
+    "James Hilton",
+    "Liam Rose",
+    "Sebastian Krslovic",
+    "Dean Bosnjak",
+    "Musa Toure"
    ],
    "in": {}
   }
@@ -1243,7 +1259,13 @@
    "in": {}
   },
   "946": {
-   "afwezig": [],
+   "afwezig": [
+    "James Delianov",
+    "Alex Nunes",
+    "Angus Reid",
+    "Will Kennedy",
+    "Jake Goodwin"
+   ],
    "in": {}
   }
  },
@@ -1271,14 +1293,19 @@
   "39": {
    "afwezig": [
     "Adam Armstrong",
-    "Nasser Djiga"
+    "Nasser Djiga",
+    "Raul Jimenez",
+    "Jean-Ricner Bellegarde"
    ],
    "in": {}
   }
  },
  "1563381": {
   "60": {
-   "afwezig": [],
+   "afwezig": [
+    "Brayann Pereira",
+    "Conor Townsend"
+   ],
    "in": {}
   },
   "75": {
@@ -1288,7 +1315,9 @@
  },
  "1563375": {
   "70": {
-   "afwezig": [],
+   "afwezig": [
+    "David Strelec"
+   ],
    "in": {}
   },
   "59": {
@@ -1310,14 +1339,20 @@
   "43": {
    "afwezig": [
     "Yousef Salech",
-    "Dylan Lawlor"
+    "Dylan Lawlor",
+    "Calum Chambers",
+    "Gabriel Osho"
    ],
    "in": {}
   }
  },
  "1563372": {
   "56": {
-   "afwezig": [],
+   "afwezig": [
+    "Scott Twine",
+    "Cam Pring",
+    "Lorent Tolaj"
+   ],
    "in": {}
   },
   "48": {
@@ -1335,12 +1370,18 @@
     "Callum O'Hare",
     "Sam Smith",
     "Ben Sheaf",
-    "Seb Revan"
+    "Seb Revan",
+    "Ollie Rathbone",
+    "Max Cleworth"
    ],
    "in": {}
   },
   "68": {
-   "afwezig": [],
+   "afwezig": [
+    "John McAtee",
+    "Akin Famewo",
+    "Ryan Hardie"
+   ],
    "in": {}
   }
  },
@@ -1371,7 +1412,11 @@
  },
  "1563380": {
   "38": {
-   "afwezig": [],
+   "afwezig": [
+    "Jeremy Ngakia",
+    "Soumaïla Coulibaly",
+    "Marc Bola"
+   ],
    "in": {}
   },
   "72": {
@@ -1391,12 +1436,17 @@
     "Kenny McLean",
     "Ali Ahmed",
     "Oscar Schwartau",
-    "Anis Ben Slimane"
+    "Anis Ben Slimane",
+    "Mo Touré"
    ],
    "in": {}
   },
   "1379": {
-   "afwezig": [],
+   "afwezig": [
+    "Dan Oyegoke",
+    "Deji Elerewe",
+    "Conor McGrandles"
+   ],
    "in": {}
   }
  },
@@ -1404,14 +1454,25 @@
   "76": {
    "afwezig": [
     "Ronald",
-    "Cameron Burgess"
+    "Cameron Burgess",
+    "Marko Stamenic",
+    "Adam Idah",
+    "Jay Fulton",
+    "Goncalo Franco",
+    "Moussa Yeo",
+    "Tiago Parente"
    ],
    "in": {}
   },
   "1335": {
    "afwezig": [
     "Collins Sichenje",
-    "Rob Apter"
+    "Rob Apter",
+    "Charlie Kelman",
+    "Will Mannion",
+    "Nathaniel Chalobah",
+    "Harvey Knibbs",
+    "Micah Mbick"
    ],
    "in": {}
   }
@@ -1419,7 +1480,8 @@
  "1563374": {
   "69": {
    "afwezig": [
-    "David Ozoh"
+    "David Ozoh",
+    "Alex Mowatt"
    ],
    "in": {}
   },
@@ -1470,12 +1532,18 @@
  },
  "1564499": {
   "1333": {
-   "afwezig": [],
+   "afwezig": [
+    "Matty Stevens"
+   ],
    "in": {}
   },
   "1350": {
    "afwezig": [
-    "Sam Hughes"
+    "Sam Hughes",
+    "Bolu Shofowoke",
+    "Matt Garbett",
+    "Rio Adebisi",
+    "Danny Ormerod"
    ],
    "in": {}
   }
@@ -1499,7 +1567,10 @@
  "1564501": {
   "1356": {
    "afwezig": [
-    "Albie Morgan"
+    "Albie Morgan",
+    "Olly Casey",
+    "CJ Hamilton",
+    "Leighton Clarkson"
    ],
    "in": {}
   },
@@ -1516,7 +1587,10 @@
    "in": {}
   },
   "1376": {
-   "afwezig": [],
+   "afwezig": [
+    "Cal Roberts",
+    "Darius Lipsiuc"
+   ],
    "in": {}
   }
  },
@@ -1558,7 +1632,8 @@
   "495": {
    "afwezig": [
     "Junior Messias",
-    "Lorenzo Colombo"
+    "Lorenzo Colombo",
+    "Joi Nuredini"
    ],
    "in": {}
   }
@@ -1601,7 +1676,8 @@
  "1550247": {
   "497": {
    "afwezig": [
-    "Nahuel Molina"
+    "Nahuel Molina",
+    "Gianluca Mancini"
    ],
    "in": {}
   },
@@ -1624,7 +1700,8 @@
     "Mario Gila",
     "Matteo Gabbia",
     "Samuel Chukwueze",
-    "Alexis Saelemaekers"
+    "Alexis Saelemaekers",
+    "Adrien Rabiot"
    ],
    "in": {
     "Samuele Birindelli": "Idrissa Touré"
@@ -1703,9 +1780,7 @@
    "in": {}
   },
   "530": {
-   "afwezig": [
-    "Ademola Lookman"
-   ],
+   "afwezig": [],
    "in": {}
   }
  },
@@ -1797,7 +1872,9 @@
    "in": {}
   },
   "2940": {
-   "afwezig": [],
+   "afwezig": [
+    "Tin Jedvaj"
+   ],
    "in": {}
   }
  },
@@ -1849,11 +1926,15 @@
  },
  "1593736": {
   "943": {
-   "afwezig": [],
+   "afwezig": [
+    "Abel Walatee"
+   ],
    "in": {}
   },
   "947": {
-   "afwezig": [],
+   "afwezig": [
+    "Emmett Shaw"
+   ],
    "in": {}
   }
  },
@@ -1876,7 +1957,14 @@
    "in": {}
   },
   "1374": {
-   "afwezig": [],
+   "afwezig": [
+    "Ryan Sweeney",
+    "Elliott Hewitt",
+    "George Abbott",
+    "Kyle Knoyle",
+    "George Maris",
+    "Rhys Oates"
+   ],
    "in": {}
   }
  },
@@ -1890,6 +1978,168 @@
   "1359": {
    "afwezig": [
     "Gideon Kodua"
+   ],
+   "in": {}
+  }
+ },
+ "1556756": {
+  "254": {
+   "afwezig": [
+    "Blair Spittal"
+   ],
+   "in": {}
+  },
+  "250": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1556754": {
+  "253": {
+   "afwezig": [
+    "Owen Goodman"
+   ],
+   "in": {}
+  },
+  "1386": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1556755": {
+  "1389": {
+   "afwezig": [
+    "Maksim Stjopin"
+   ],
+   "in": {}
+  },
+  "249": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1556757": {
+  "256": {
+   "afwezig": [
+    "Lukas Fadinger"
+   ],
+   "in": {}
+  },
+  "258": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1557553": {
+  "40": {
+   "afwezig": [
+    "Hugo Ekitike",
+    "Wataru Endo",
+    "Conor Bradley"
+   ],
+   "in": {}
+  },
+  "1346": {
+   "afwezig": [
+    "Frank Onyeka",
+    "Taiwo Awoniyi"
+   ],
+   "in": {}
+  }
+ },
+ "1557547": {
+  "42": {
+   "afwezig": [],
+   "in": {}
+  },
+  "57": {
+   "afwezig": [],
+   "in": {}
+  }
+ },
+ "1557550": {
+  "51": {
+   "afwezig": [
+    "Lewis Dunk",
+    "Kaoru Mitoma",
+    "Stefanos Tzimas"
+   ],
+   "in": {}
+  },
+  "33": {
+   "afwezig": [
+    "Andrey Santos",
+    "Mason Mount",
+    "Benjamin Sesko",
+    "Leny Yoro",
+    "Manuel Ugarte",
+    "Carlos Baleba"
+   ],
+   "in": {}
+  }
+ },
+ "1557548": {
+  "35": {
+   "afwezig": [
+    "Ryan Christie",
+    "Ben Gannon-Doak"
+   ],
+   "in": {}
+  },
+  "66": {
+   "afwezig": [
+    "Tyrone Mings",
+    "Amadou Onana"
+   ],
+   "in": {}
+  }
+ },
+ "1557555": {
+  "65": {
+   "afwezig": [
+    "Dan Ndoye"
+   ],
+   "in": {}
+  },
+  "36": {
+   "afwezig": [
+    "Josh King",
+    "Ryan Sessegnon"
+   ],
+   "in": {}
+  }
+ },
+ "1557549": {
+  "55": {
+   "afwezig": [
+    "Mathias Jensen",
+    "Jannik Schuster",
+    "Rico Henry"
+   ],
+   "in": {}
+  },
+  "52": {
+   "afwezig": [
+    "Daichi Kamada",
+    "Jean-Philippe Mateta"
+   ],
+   "in": {}
+  }
+ },
+ "1557556": {
+  "746": {
+   "afwezig": [
+    "Granit Xhaka",
+    "Brian Brobbey",
+    "Habib Diarra"
+   ],
+   "in": {}
+  },
+  "64": {
+   "afwezig": [
+    "Oliver McBurnie",
+    "Nobel Mendy",
+    "Tim Iroegbunam"
    ],
    "in": {}
   }
