@@ -1625,9 +1625,15 @@
     "Kevin Carlos",
     "Raphael Kofler",
     "Mattia Felici",
-    "Joseph Liteta"
+    "Joseph Liteta",
+    "M'Bala Nzola"
    ],
-   "in": {}
+   "in": {
+    "Yerry Mina": "Alessandro Deiola"
+   },
+   "wissels": {
+    "Alessandro Deiola": "Alessandro Romano"
+   }
   },
   "495": {
    "afwezig": [
@@ -1641,14 +1647,17 @@
  "1550251": {
   "502": {
    "afwezig": [
-    "Christ Inao Oulaï"
+    "Christ Inao Oulaï",
+    "Fabiano Parisi",
+    "Valdepeñas"
    ],
    "in": {}
   },
   "487": {
    "afwezig": [
     "Danilho Doekhi",
-    "Josip Šutalo"
+    "Josip Šutalo",
+    "Nicolò Rovella"
    ],
    "in": {}
   }
@@ -1666,7 +1675,9 @@
   },
   "517": {
    "afwezig": [
-    "Juan Jesus"
+    "Juan Jesus",
+    "Simon Sohm",
+    "Marin Šverko"
    ],
    "in": {
     "Ardian Ismajli": "Pietro Comuzzo"
@@ -1677,12 +1688,16 @@
   "497": {
    "afwezig": [
     "Nahuel Molina",
-    "Gianluca Mancini"
+    "Gianluca Mancini",
+    "Mario Hermoso"
    ],
    "in": {}
   },
   "512": {
-   "afwezig": [],
+   "afwezig": [
+    "Anthony Oyono",
+    "Monterisi"
+   ],
    "in": {}
   }
  },
@@ -1733,7 +1748,8 @@
   "84": {
    "afwezig": [
     "Antoine Mendy",
-    "Laurent Abergel"
+    "Laurent Abergel",
+    "Moïse Bombito"
    ],
    "in": {}
   }
@@ -1741,24 +1757,34 @@
  "1552861": {
   "96": {
    "afwezig": [
-    "Mark McKenzie"
+    "Mark McKenzie",
+    "Rasmus Nicolaisen",
+    "Niklas Schmidt",
+    "Santiago Hidalgo"
    ],
    "in": {}
   },
   "77": {
-   "afwezig": [],
+   "afwezig": [
+    "Jordan Lefort",
+    "Emmanuel Biumla",
+    "Maël Gernigon"
+   ],
    "in": {}
   }
  },
  "1552858": {
   "97": {
    "afwezig": [
-    "Formose Mendy"
+    "Formose Mendy",
+    "Ibrahima Baldé"
    ],
    "in": {}
   },
   "108": {
-   "afwezig": [],
+   "afwezig": [
+    "Danny Namaso"
+   ],
    "in": {}
   }
  },
@@ -1780,7 +1806,10 @@
    "in": {}
   },
   "530": {
-   "afwezig": [],
+   "afwezig": [
+    "Álex Baena",
+    "Morten Hjulmand"
+   ],
    "in": {}
   }
  },
@@ -1795,7 +1824,8 @@
   "532": {
    "afwezig": [
     "Jesús Vázquez",
-    "Diego López"
+    "Diego López",
+    "Aliou Dieng"
    ],
    "in": {}
   }
@@ -1803,7 +1833,8 @@
  "1570511": {
   "548": {
    "afwezig": [
-    "Ander Barrenetxea"
+    "Ander Barrenetxea",
+    "Job Ochieng"
    ],
    "in": {
     "Jon Moncayola": "Lucas Torró",
@@ -1843,7 +1874,9 @@
  "1575598": {
   "228": {
    "afwezig": [
-    "Luis Suárez"
+    "Luis Suárez",
+    "Zeno Debast",
+    "João Simões"
    ],
    "in": {
     "Luis Suárez": "Fotis Ioannidis"
@@ -1883,13 +1916,15 @@
    "afwezig": [
     "Julián Quiñones",
     "Christopher Bonsu Baah",
-    "Mohammed Al-Qahtani"
+    "Mohammed Al-Qahtani",
+    "Waleed Al-Ahmed"
    ],
    "in": {}
   },
   "2928": {
    "afwezig": [
-    "Majed Kanabah"
+    "Majed Kanabah",
+    "Omar Mascarell"
    ],
    "in": {}
   }
@@ -1933,7 +1968,8 @@
   },
   "947": {
    "afwezig": [
-    "Emmett Shaw"
+    "Emmett Shaw",
+    "Sabit Ngor"
    ],
    "in": {}
   }
@@ -1947,13 +1983,19 @@
    "in": {}
   },
   "748": {
-   "afwezig": [],
+   "afwezig": [
+    "Corey Addai",
+    "Will Collar",
+    "Joe Lewis"
+   ],
    "in": {}
   }
  },
  "1564503": {
   "1370": {
-   "afwezig": [],
+   "afwezig": [
+    "Shane McLoughlin"
+   ],
    "in": {}
   },
   "1374": {
@@ -2035,14 +2077,16 @@
    "afwezig": [
     "Hugo Ekitike",
     "Wataru Endo",
-    "Conor Bradley"
+    "Conor Bradley",
+    "Virgil van Dijk"
    ],
    "in": {}
   },
   "1346": {
    "afwezig": [
     "Frank Onyeka",
-    "Taiwo Awoniyi"
+    "Taiwo Awoniyi",
+    "Josh Eccles"
    ],
    "in": {}
   }
@@ -2053,7 +2097,9 @@
    "in": {}
   },
   "57": {
-   "afwezig": [],
+   "afwezig": [
+    "Sasa Lukic"
+   ],
    "in": {}
   }
  },
@@ -2104,7 +2150,8 @@
   "36": {
    "afwezig": [
     "Josh King",
-    "Ryan Sessegnon"
+    "Ryan Sessegnon",
+    "Oscar Bobb"
    ],
    "in": {}
   }
@@ -2114,14 +2161,19 @@
    "afwezig": [
     "Mathias Jensen",
     "Jannik Schuster",
-    "Rico Henry"
+    "Rico Henry",
+    "Nathan Collins",
+    "Aaron Hickey",
+    "Callum Wilson"
    ],
    "in": {}
   },
   "52": {
    "afwezig": [
     "Daichi Kamada",
-    "Jean-Philippe Mateta"
+    "Jean-Philippe Mateta",
+    "Ismaïla Sarr",
+    "Ben Chilwell"
    ],
    "in": {}
   }
@@ -2139,7 +2191,8 @@
    "afwezig": [
     "Oliver McBurnie",
     "Nobel Mendy",
-    "Tim Iroegbunam"
+    "Tim Iroegbunam",
+    "Elliot Stroud"
    ],
    "in": {}
   }
